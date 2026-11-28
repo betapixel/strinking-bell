@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html><head>
+<script>window.__resources = {};</script>
+<script src="assets/js/react.production.min.js"></script>
+<script src="assets/js/react-dom.production.min.js"></script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="assets/js/dc-runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_2.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_5.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_6.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_2.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_5.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_6.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_1.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_2.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_3.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_5.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_6.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_10.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_11.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_12.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_10.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_11.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_12.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_10.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_11.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_12.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_10.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_11.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/font_12.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_7.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_8.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_9.woff2") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_10.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_11.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/font_12.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_13.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_14.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_15.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_16.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_17.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_18.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_19.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/font_20.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_17.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_18.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_19.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/font_20.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_17.woff2") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_18.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_19.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/font_20.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<script src="assets/js/image-slot.js"></script>
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #07090a; color: #f4f1ea; font-family: "Manrope", system-ui, sans-serif; text-wrap: pretty; -webkit-font-smoothing: antialiased; }
+a { color: #f4f1ea; text-decoration: none; }
+a:hover { color: #8fe3b0; }
+:focus-visible { outline: 2px solid #4fd08a; outline-offset: 3px; }
+@keyframes sbIn { from { opacity: 0; transform: translateY(-18px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes sbFlow { to { stroke-dashoffset: -18; } }
+@keyframes sbSpin { to { transform: rotate(360deg); } }
+@keyframes sbPulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+</style>
+
+</helmet>
+
+<nav style="position: sticky; top: 0; z-index: 20; background: rgba(7,9,10,0.78); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.06);">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 18px clamp(20px,4vw,48px); display: flex; align-items: center; gap: 32px; flex-wrap: wrap;">
+    <a href="#top" style="display: flex; align-items: center; gap: 10px; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; margin-right: auto;">
+      <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4fd08a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>
+      Striking Bell
+    </a>
+    <a href="#" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; border: 1px solid rgba(79,208,138,0.5); color: #b4f3cc; font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase;" style-hover="background: rgba(79,208,138,0.1);"><svg width="15" height="15" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" x2="3" y1="12" y2="12"></line></svg>Log In</a>
+  </div>
+</nav>
+
+<header id="top" data-screen-label="Hero" style="position: relative; overflow: hidden; background: radial-gradient(900px 600px at 8% 0%, rgba(47,179,108,0.16), transparent 70%), radial-gradient(800px 600px at 100% 100%, rgba(30,60,48,0.35), transparent 70%), #07090a;">
+  <div style="max-width: 1240px; margin: 0 auto; padding: clamp(96px,14vh,160px) clamp(20px,4vw,48px) clamp(96px,12vh,140px);">
+    <span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e; margin-bottom: 36px;">Premarket • Economic News • Market Open</span>
+    <h1 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(46px, 6.6vw, 96px); line-height: 1.02; letter-spacing: -0.02em; margin: 0; max-width: 15ch;">Trade the Premarket, Economic News &amp; Market Open <span style="background: linear-gradient(100deg, #2fb36c 0%, #b4f3cc 45%, #3cc47c 100%); -webkit-background-clip: text; background-clip: text; color: transparent;">With an 80% Historical Win Rate.</span></h1>
+    <p style="font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; font-weight: 500; margin: 40px 0 0; max-width: 46ch;">Follow Erick Salgado's personal trades and real-time market analysis <strong style="font-weight: 800; color: #b4f3cc;">LIVE every trading day at 9:15 AM ET.</strong></p>
+    <a href="#join" style="display: inline-flex; align-items: center; gap: 18px; margin-top: 44px; padding: 22px clamp(24px, 5vw, 40px); border-radius: 999px; background: linear-gradient(180deg, #a8f0c4, #3cc47c); color: #04140b; font-size: 14px; font-weight: 800; letter-spacing: clamp(0.08em, 0.5vw, 0.18em); text-transform: uppercase; max-width: 100%; box-sizing: border-box; box-shadow: 0 10px 40px rgba(60,196,124,0.25);" style-hover="filter: brightness(1.08);">JOIN STRIKING BELL <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+    <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(18px, 1.7vw, 24px); color: #8fe3b0; margin: 44px 0 0;">Real Trades. Live Market Analysis. A Systematic Approach to Trading.</p>
+  </div>
+</header>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px,4vw,48px);">
+
+  <section id="record" data-screen-label="Track Record" style="padding: clamp(64px, 10vw, 96px) 0;">
+    <span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e; margin-bottom: 24px;">The Numbers Speak for Themselves.</span>
+    <h2 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(38px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; margin: 0;">134 Days of <span style="background: linear-gradient(100deg, #2fb36c, #b4f3cc 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">Results.</span></h2>
+    <p style="font-size: 18px; line-height: 1.6; color: rgba(244,241,234,0.66); margin: 16px 0 36px; max-width: 52ch;">Discover the historical performance of our premarket, economic news, and market-opening trades.</p>
+
+    <div ref="{{ widgetRef }}" style="border-radius: 24px; background: linear-gradient(180deg, #121414, #0b0c0d); border: 1px solid rgba(255,255,255,0.08); overflow: hidden; box-shadow: 0 30px 100px rgba(0,0,0,0.5), 0 0 60px rgba(79,201,138,0.06); font-family: 'JetBrains Mono', ui-monospace, monospace;">
+      <div style="display: flex; align-items: center; gap: 14px; padding: 14px 22px; border-bottom: 1px solid rgba(255,255,255,0.06); flex-wrap: wrap;">
+        <span style="width: 36px; height: 36px; border-radius: 50%; background: rgba(79,201,138,0.12); color: #4fc98a; display: grid; place-items: center; flex: none;"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg></span>
+        <span style="font-family: Manrope, sans-serif; font-size: 18px; font-weight: 700;">Win History</span>
+        <span style="font-size: 12px; letter-spacing: 0.16em; color: rgba(244,241,234,0.55); margin-right: auto;">VERIFIED DAILY RESULTS · 134 DAYS</span>
+        <a href="#" style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(244,241,234,0.75);"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M16 2v4"></path><path d="M8 2v4"></path><path d="M3 10h18"></path></svg>Calendar<svg width="12" height="12" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
+      </div>
+      <div style="padding: 22px; display: flex; flex-wrap: wrap; gap: 22px 28px;">
+        <div style="flex: 1 1 260px; max-width: 340px; display: flex; flex-direction: column; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 18px; padding-bottom: 6px;">
+            <div style="position: relative; width: 120px; height: 120px; flex: none;">
+              <svg width="120" height="120" sc-camel-view-box="0 0 168 168" style="display: block; transform: rotate(-90deg); filter: drop-shadow(0 0 8px rgba(79,201,138,0.4));"><circle cx="84" cy="84" r="72" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="12"></circle><circle cx="84" cy="84" r="72" fill="none" stroke="#4fc98a" stroke-width="12" stroke-linecap="round" stroke-dasharray="{{ ringDash }}"></circle></svg>
+              <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;">
+                <span style="font-size: 32px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums;">{{ rateN }}<span style="font-size: 13px; color: rgba(244,241,234,0.6);">%</span></span>
+                <span style="font-size: 10px; letter-spacing: 0.16em; color: rgba(244,241,234,0.7);">WIN RATE</span>
+              </div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: rgba(244,241,234,0.7);">
+              <span><strong style="color: #4fc98a;">118</strong> wins</span>
+              <span><strong style="color: #f0716a;">30</strong> losses</span>
+              <span><strong style="color: #e0a13a;">34</strong> breakeven</span>
+            </div>
+          </div>
+          <div style="border-radius: 16px; background: #0a0c0c; border: 1px solid rgba(255,255,255,0.06); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;"><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.72);"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4fc98a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>STREAK</span><span style="font-size: 20px; font-weight: 800; color: #4fc98a; font-variant-numeric: tabular-nums;">+{{ streakN }} <span style="font-size: 12px; font-weight: 500; color: rgba(244,241,234,0.6);">days</span></span></div>
+          <div style="border-radius: 16px; background: #0a0c0c; border: 1px solid rgba(255,255,255,0.06); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;"><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.72);"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4fc98a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l4 2"></path></svg>LAST 10</span><span style="font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums;">{{ last10N }}<span style="font-size: 12px; font-weight: 500; color: rgba(244,241,234,0.6);">/10</span></span></div>
+          <div style="border-radius: 16px; background: #0a0c0c; border: 1px solid rgba(255,255,255,0.06); padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;"><span style="display: flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.72);">TRADES</span><span style="font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums;">{{ tradesN }}</span></div>
+        </div>
+        <div style="flex: 3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">
+          <div style="height: 8px; border-radius: 999px; background: rgba(255,255,255,0.05); overflow: hidden;"><div style="display: flex; height: 100%; width: {{ barW }};"><span style="flex: 118; background: #4fc98a;"></span><span style="flex: 30; background: #e5534b;"></span><span style="flex: 34; background: #c8861a;"></span></div></div>
+          <div style="display: flex; justify-content: space-between; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.7); margin-top: 4px;"><span>TRACK RECORD · CUMULATIVE W-L</span><span style="color: #4fc98a; font-weight: 800;">{{ cumLabel }}</span></div>
+          <div sc-camel-on-mouse-move="{{ onChartMove }}" sc-camel-on-mouse-leave="{{ onChartLeave }}" style="cursor: crosshair;">{{ cumChart }}</div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.7);"><span>LAST 30 DAYS</span><span style="display: flex; align-items: center; gap: 8px;"><span style="width: 10px; height: 10px; border-radius: 3px; background: #e5534b;"></span>L<span style="width: 10px; height: 10px; border-radius: 3px; background: #c8861a; margin-left: 4px;"></span>BE<span style="width: 10px; height: 10px; border-radius: 3px; background: #4fc98a; margin-left: 4px;"></span>W<span style="margin-left: 10px; color: rgba(244,241,234,0.5);">newest →</span></span></div>
+          <div style="display: grid; grid-template-columns: repeat({{ tileCols }}, minmax(0,1fr)); gap: 3px;">
+            <sc-for list="{{ last30 }}" as="d" hint-placeholder-count="30">
+              <span title="{{ d.label }}" style="height: 26px; border-radius: 5px; background: {{ d.color }}; opacity: {{ d.o }}; transform: {{ d.t }}; transition: transform .15s;" style-hover="transform: translateY(-3px); filter: brightness(1.15);"></span>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px;"><a href="#record" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(63,214,198,0.5); background: rgba(63,214,198,0.08); color: rgb(63,214,198); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(63,214,198,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(63,214,198); box-shadow: 0 0 10px rgb(63,214,198);"></span>WIN HISTORY ↓</a></div>
+  
+  </section>
+
+  <section data-screen-label="Three Opportunities" style="padding: 40px 0 120px;">
+    <span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e; margin-bottom: 24px;">Three Opportunities. One Trading Room.</span>
+    <h2 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(38px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 56px; max-width: 18ch;">Three Ways to Trade the Market. <span style="background: linear-gradient(100deg, #2fb36c, #b4f3cc 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">One Proven Approach.</span></h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px;">
+
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="border-radius: 28px; padding: clamp(24px, 5vw, 40px); background: linear-gradient(180deg, #111415, #0c0e0f); border: 1px solid rgba(255,255,255,0.07); flex: 1; display: flex; flex-direction: column; gap: 18px;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span style="width: 52px; height: 52px; border-radius: 14px; background: rgba(79,208,138,0.12); color: #6fdc9e; display: grid; place-items: center;"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8"></path><path d="m4.93 10.93 1.41 1.41"></path><path d="M2 18h2"></path><path d="M20 18h2"></path><path d="m19.07 10.93-1.41 1.41"></path><path d="M22 22H2"></path><path d="m8 6 4-4 4 4"></path><path d="M16 18a4 4 0 0 0-8 0"></path></svg></span>
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: rgba(244,241,234,0.5);">01 — PREMARKET</span>
+        </div>
+        <h3 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: 36px; line-height: 1.08; margin: 10px 0 0;">Trade Before the Opening Bell.</h3>
+        <p style="font-size: 16px; line-height: 1.65; color: rgba(244,241,234,0.66); margin: 0;">Start your day with a clear trading plan for QQQ and SPY, including directional bias, entry levels, profit targets, and stop-loss levels.</p>
+        <div style="margin-top: auto; padding-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px;">
+          <div style="border-radius: 16px; background: #15191a; border: 1px solid rgba(255,255,255,0.06); padding: 16px; display: flex; flex-direction: column; gap: 8px; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 800;"><span>QQQ</span><span style="color: #6fdc9e;">▲ Bullish</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Entry</span><span style="color: #f4f1ea;">512.60</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Target</span><span style="color: #6fdc9e;">515.40</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Stop</span><span style="color: #f07075;">511.20</span></div>
+          </div>
+          <div style="border-radius: 16px; background: #15191a; border: 1px solid rgba(255,255,255,0.06); padding: 16px; display: flex; flex-direction: column; gap: 8px; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 800;"><span>SPY</span><span style="color: #f07075;">▼ Bearish</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Entry</span><span style="color: #f4f1ea;">589.80</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Target</span><span style="color: #6fdc9e;">587.10</span></div>
+            <div style="display: flex; justify-content: space-between; color: rgba(244,241,234,0.6);"><span>Stop</span><span style="color: #f07075;">591.00</span></div>
+          </div>
+        </div>
+      </div>
+        <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 14px;"><a href="#how" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(245,196,81,0.5); background: rgba(245,196,81,0.08); color: rgb(245,196,81); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(245,196,81,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(245,196,81); box-shadow: 0 0 10px rgb(245,196,81);"></span>PREMARKET ↓</a></div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="border-radius: 28px; padding: clamp(24px, 5vw, 40px); background: linear-gradient(180deg, #111415, #0c0e0f); border: 1px solid rgba(255,255,255,0.07); flex: 1; display: flex; flex-direction: column; gap: 18px;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span style="width: 52px; height: 52px; border-radius: 14px; background: rgba(79,208,138,0.12); color: #6fdc9e; display: grid; place-items: center;"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path><path d="M18 14h-8"></path><path d="M15 18h-5"></path><path d="M10 6h8v4h-8V6Z"></path></svg></span>
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: rgba(244,241,234,0.5);">02 — ECONOMIC NEWS</span>
+        </div>
+        <h3 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: 36px; line-height: 1.08; margin: 10px 0 0;">Trade the Events That Move Markets.</h3>
+        <p style="font-size: 16px; line-height: 1.65; color: rgba(244,241,234,0.66); margin: 0;">Follow our analysis and trade setups around major economic releases, including inflation reports, employment data, and other market-moving events.</p>
+        <div style="margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 10px;">
+          <span style="padding: 12px 18px; border-radius: 14px; background: #15191a; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; color: rgba(244,241,234,0.55);">CPI</span>
+          <span style="padding: 12px 18px; border-radius: 14px; background: #15191a; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; color: rgba(244,241,234,0.55);">PPI</span>
+          <span style="padding: 12px 18px; border-radius: 14px; background: linear-gradient(180deg, #a8f0c4, #3cc47c); font-size: 13px; font-weight: 800; letter-spacing: 0.14em; color: #04140b;">NFP · 8:30</span>
+          <span style="padding: 12px 18px; border-radius: 14px; background: #15191a; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; color: rgba(244,241,234,0.55);">FOMC</span>
+        </div>
+      </div>
+        <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 14px;"><a href="#join" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(255,159,74,0.5); background: rgba(255,159,74,0.08); color: rgb(255,159,74); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(255,159,74,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(255,159,74); box-shadow: 0 0 10px rgb(255,159,74);"></span>ECONOMIC NEWS ↓</a></div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="border-radius: 28px; padding: clamp(24px, 5vw, 40px); background: linear-gradient(180deg, #111415, #0c0e0f); border: 1px solid rgba(255,255,255,0.07); flex: 1; display: flex; flex-direction: column; gap: 18px;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <span style="width: 52px; height: 52px; border-radius: 14px; background: rgba(79,208,138,0.12); color: #6fdc9e; display: grid; place-items: center;"><svg width="24" height="24" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"></path></svg></span>
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: rgba(244,241,234,0.5);">03 — MARKET OPEN</span>
+        </div>
+        <h3 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: 36px; line-height: 1.08; margin: 10px 0 0;">Trade the Opening Bell LIVE.</h3>
+        <p style="font-size: 16px; line-height: 1.65; color: rgba(244,241,234,0.66); margin: 0;">Join Erick Salgado as he analyzes and trades the market opening in real time. Follow his entries, exits, and market commentary as the action unfolds.</p>
+        <div style="margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+          <span style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: #e5484d; color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 0.14em;"><span style="width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: sbPulse 1.4s infinite;"></span>LIVE</span>
+          <span style="font-size: 15px; font-weight: 600;">9:15 AM ET · QQQ · SPY</span>
+        </div>
+      </div>
+        <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 14px;"><a href="#room" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(76,201,240,0.5); background: rgba(76,201,240,0.08); color: rgb(76,201,240); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(76,201,240,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(76,201,240); box-shadow: 0 0 10px rgb(76,201,240);"></span>MARKET OPEN ↓</a></div>
+      </div>
+    </div>
+  
+  </section>
+
+  <section id="room" data-screen-label="Live with Erick" style="padding: clamp(72px, 12vw, 120px) 0; border-top: 1px solid rgba(255,255,255,0.06); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 64px; align-items: center;">
+    <div style="display: flex; flex-direction: column; gap: 24px; align-items: flex-start;">
+      <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+        <span style="display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; background: #e5484d; color: #fff; font-size: 13px; font-weight: 800; letter-spacing: 0.14em; box-shadow: 0 0 24px rgba(229,72,77,0.45);"><span style="width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: sbPulse 1.4s infinite;"></span>LIVE</span>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e;">Live Trading Room • 9:15 AM ET</span>
+      </div>
+      <h2 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(40px, 6vw, 88px); line-height: 1.0; letter-spacing: -0.02em; margin: 0;">Trade Live With <span style="display: block; background: linear-gradient(100deg, #2fb36c, #c4f6d6 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">Erick Salgado.</span></h2>
+      <p style="font-size: 20px; font-weight: 700; margin: 0;">Stop trying to figure out the market alone.</p>
+      <p style="font-size: 18px; line-height: 1.65; color: rgba(244,241,234,0.7); margin: 0; max-width: 52ch;">Join Erick every trading day as he shares his personal market analysis, identifies trading opportunities, and explains his decisions in real time.</p>
+      <div style="align-self: stretch; display: flex; flex-direction: column; border-top: 1px solid rgba(255,255,255,0.08);">
+        <sc-for list="{{ watch }}" as="w" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 18px; font-weight: 700;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #4fd08a; box-shadow: 0 0 12px rgba(79,208,138,0.6); flex: none;"></span>{{ w }}</div>
+        </sc-for>
+      </div>
+      <p style="font-size: 18px; line-height: 1.65; color: rgba(244,241,234,0.7); margin: 0; max-width: 52ch;">From the premarket session to the opening bell, you'll have access to professional market analysis as it happens.</p>
+      <a href="#join" style="display: inline-flex; align-items: center; gap: 18px; margin-top: 8px; padding: 20px clamp(22px, 5vw, 36px); border-radius: 999px; background: linear-gradient(180deg, #a8f0c4, #3cc47c); color: #04140b; font-size: 13px; font-weight: 800; letter-spacing: clamp(0.08em, 0.5vw, 0.18em); text-transform: uppercase; max-width: 100%; box-sizing: border-box;" style-hover="filter: brightness(1.08);">JOIN THE LIVE TRADING ROOM <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 0; min-width: 0;">
+      <div style="border-radius: 24px; background: #0e1112; border: 1px solid rgba(255,255,255,0.09); overflow: hidden; box-shadow: 0 40px 120px rgba(0,0,0,0.6), 0 0 80px rgba(47,179,108,0.08);">
+      <div style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,0.07);">
+        <div style="display: flex; gap: 7px;"><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span></div>
+        <span style="font-size: 14px; font-weight: 600; margin-right: auto;">Striking Bell · Live Trading Room</span>
+        <sc-if value="{{ showCountdown }}" hint-placeholder-val="{{ true }}">
+          <span style="padding: 6px 12px; border-radius: 8px; background: rgba(79,208,138,0.12); color: #8fe3b0; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; font-variant-numeric: tabular-nums;">NEXT SESSION {{ countdown }}</span>
+        </sc-if>
+        <sc-if value="{{ hideCountdown }}" hint-placeholder-val="{{ false }}">
+          <span style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 8px; background: #e5484d; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.1em;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #fff;"></span>LIVE</span>
+        </sc-if>
+      </div>
+      <div style="padding: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <div style="position: relative; aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; background: #15191a;">
+          <image-slot id="erick-live" shape="rect" placeholder="Drop a photo of Erick trading live" src="assets/images/erick-trading.webp"></image-slot>
+          <span style="position: absolute; top: 14px; right: 14px; padding: 7px 12px; border-radius: 8px; background: rgba(0,0,0,0.7); font-size: 13px; font-weight: 600; pointer-events: none;">Sharing screen</span>
+          <span style="position: absolute; left: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 10px; background: rgba(0,0,0,0.72); font-size: 14px; font-weight: 700; pointer-events: none;"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#4fd08a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>Erick Salgado · Host</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px;">
+          <sc-for list="{{ members }}" as="m" hint-placeholder-count="4">
+            <div style="border-radius: 12px; background: #15191a; padding: 18px 10px 10px; display: flex; flex-direction: column; align-items: center; gap: 12px;">
+              <span style="width: 40px; height: 40px; border-radius: 50%; background: #1f2a24; color: #8fe3b0; display: grid; place-items: center; font-size: 13px; font-weight: 800;">{{ m }}</span>
+              <span style="align-self: flex-start; font-size: 12px; color: rgba(244,241,234,0.5);">Member</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: clamp(10px, 3vw, 22px); padding: 14px clamp(12px, 3vw, 20px); border-top: 1px solid rgba(255,255,255,0.07); font-size: 12px; color: rgba(244,241,234,0.75);">
+        <span style="display: flex; flex-direction: column; align-items: center; gap: 4px;"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" x2="12" y1="19" y2="22"></line></svg>Mute</span>
+        <span style="display: flex; flex-direction: column; align-items: center; gap: 4px;"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path><rect x="2" y="6" width="14" height="12" rx="2"></rect></svg>Video</span>
+        <span style="margin-left: auto; display: flex; flex-direction: column; align-items: center; gap: 4px;"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Participants</span>
+        <span style="display: flex; flex-direction: column; align-items: center; gap: 4px;"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg>Chat</span>
+        <span style="margin-right: auto; display: flex; flex-direction: column; align-items: center; gap: 4px;"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>Share</span>
+        <span style="padding: 10px 18px; border-radius: 10px; background: #e5484d; color: #fff; font-size: 14px; font-weight: 700;">Leave</span>
+      </div>
+    </div>
+      <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px;"><a href="#room" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(255,107,107,0.5); background: rgba(255,107,107,0.08); color: rgb(255,107,107); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(255,107,107,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(255,107,107); box-shadow: 0 0 10px rgb(255,107,107);"></span>LIVE TRADING ROOM ↓</a></div>
+    </div>
+  </section>
+
+  <section id="how" data-screen-label="How It Works" style="padding: clamp(72px, 12vw, 120px) 0; border-top: 1px solid rgba(255,255,255,0.06);">
+    <span style="display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e; margin-bottom: 24px;">How It Works</span>
+    <h2 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(38px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 44px;">Your Trading Day. <span style="background: linear-gradient(100deg, #2fb36c, #b4f3cc 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">Simplified.</span></h2>
+
+    <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px;">
+      <h3 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; margin: 0;">Pre-Market Trade Suggestions</h3>
+      <p style="font-size: 18px; line-height: 1.6; color: rgba(244,241,234,0.7); margin: 0;">Get your entries, stops and take profits.</p>
+    </div>
+
+    <div style="border-radius: 22px; background: #0c0e0f; border: 1px solid rgba(255,255,255,0.09); overflow: hidden; box-shadow: 0 40px 120px rgba(0,0,0,0.55), 0 0 80px rgba(47,179,108,0.07);">
+      <div style="display: flex; align-items: center; gap: 14px; padding: 13px 18px; border-bottom: 1px solid rgba(255,255,255,0.07); background: #101314; flex-wrap: wrap;">
+        <div style="display: flex; gap: 7px;"><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #2a2e30;"></span></div>
+        <span style="font-size: 14px; font-weight: 600;">Striking Bell · Trading Room</span>
+        <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; padding: 4px 10px; border-radius: 6px; background: rgba(255,255,255,0.06); color: rgba(244,241,234,0.8);">SPY · 1m</span>
+        <span style="margin-left: auto; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: rgba(244,241,234,0.5);">{{ replayClock }} ET</span>
+        <span style="padding: 5px 11px; border-radius: 7px; background: rgba(79,208,138,0.12); color: #8fe3b0; font-size: 11px; font-weight: 800; letter-spacing: 0.1em;">PREMARKET</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap;">
+        <div style="flex: 2 1 520px; min-width: 0; padding: 18px; position: relative;">
+          {{ replayChart }}
+        </div>
+        <div style="flex: 1 1 300px; min-width: 0; border-left: 1px solid rgba(255,255,255,0.07); background: #0e1012; display: flex; flex-direction: column;">
+          <div style="padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: space-between;"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.14em; color: rgba(244,241,234,0.6);">TRADE SUGGESTIONS</span><span style="width: 7px; height: 7px; border-radius: 50%; background: #34c778; animation: sbPulse 1.4s infinite;"></span></div>
+          <div style="padding: 16px; display: flex; flex-direction: column; gap: 14px; min-height: 300px;">
+            <sc-for list="{{ replayFeed }}" as="m" hint-placeholder-count="1">
+              <div style="display: flex; gap: 10px; align-items: flex-start; animation: sbIn .5s cubic-bezier(.2,.9,.3,1.2) both;">
+                <span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 50% 35%, #12382a, #0a1f17); border: 1px solid rgba(52,199,120,0.25); color: #34c778; display: grid; place-items: center; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 800;">SB</span>
+                <sc-if value="{{ m.card }}" hint-placeholder-val="{{ true }}"><div style="flex: 1; min-width: 0; border-radius: 12px; background: #111a17; border: 1px solid rgba(52,199,120,0.2); padding: 10px 14px 12px;"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;"><span style="font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; color: #f5f5f3;">Striking Bell</span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; color: #8b908d;">{{ m.date }}</span><sc-if value="{{ m.win }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 5px; border: 1px solid rgba(52,199,120,0.5); background: rgba(52,199,120,0.12); color: #34c778; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 800; animation: sbIn .4s both;"><svg width="12" height="12" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>WIN</span></sc-if></div>
+                    <div style="font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; color: #f5f5f3; margin-top: 4px;">{{ m.title }}</div>
+                    <div style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; line-height: 1.6; color: #e4e4e0; margin-top: 6px;">{{ m.body }}</div></div></sc-if>
+                <sc-if value="{{ m.plain }}" hint-placeholder-val="{{ false }}"><div style="flex: 1; min-width: 0; padding-top: 1px;"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;"><span style="font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; color: #f5f5f3;">Striking Bell</span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; color: #8b908d;">{{ m.date }}</span><sc-if value="{{ m.win }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px; border-radius: 5px; border: 1px solid rgba(52,199,120,0.5); background: rgba(52,199,120,0.12); color: #34c778; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 800; animation: sbIn .4s both;"><svg width="12" height="12" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"></path><path d="M16 7h6v6"></path></svg>WIN</span></sc-if></div>
+                    <div style="font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; color: #f5f5f3; margin-top: 4px;">{{ m.title }}</div>
+                    <div style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; line-height: 1.6; color: #e4e4e0; margin-top: 6px;">{{ m.body }}</div></div></sc-if>
+              </div>
+            </sc-for>
+            <sc-if value="{{ winHit }}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; gap: 10px; align-items: flex-start; animation: sbIn .5s cubic-bezier(.2,.9,.3,1.2) both;">
+                <span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 50% 35%, #12382a, #0a1f17); border: 1px solid rgba(52,199,120,0.25); color: #34c778; display: grid; place-items: center; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 800;">SB</span>
+                <div style="flex: 1; min-width: 0; border-radius: 12px; background: linear-gradient(180deg, rgba(52,199,120,0.2), rgba(52,199,120,0.08)); border: 1px solid rgba(52,199,120,0.55); padding: 10px 14px 12px; box-shadow: 0 0 30px rgba(52,199,120,0.18);">
+                  <div style="display: flex; align-items: center; gap: 8px;"><span style="font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600; color: #f5f5f3;">Striking Bell</span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; color: #8b908d;">just now</span></div>
+                  <div style="display: flex; align-items: center; gap: 8px; font-family: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif; font-size: 15px; font-weight: 700; color: #fff; margin-top: 6px;"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#34c778" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation: sbPulse 1.2s infinite;"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>Take profit now!</div>
+                  <div style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #b4f3cc; margin-top: 6px;">SPY 761.00 · +1.00 pt</div>
+                </div>
+              </div>
+            </sc-if>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  
+    <div style="display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px; grid-column: 1 / -1;">
+      <a href="#how" style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(79,208,138,0.5); background: rgba(79,208,138,0.08); color: rgb(79,208,138); font-size: 13px; font-weight: 800; letter-spacing: 0.2em;" style-hover="background: rgba(79,208,138,0.16);"><span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(79,208,138); box-shadow: 0 0 10px rgb(79,208,138);"></span>TRADE SUGGESTIONS ↓</a>
+    </div>
+  </section>
+
+  
+  
+
+  <section data-screen-label="Everything Connected" style="padding: clamp(64px, 10vw, 100px) 0 clamp(72px, 12vw, 120px); border-top: 1px solid rgba(255,255,255,0.06);">
+    <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
+    <div style="position: relative; width: 100%; aspect-ratio: 1000 / 620; container-type: inline-size;">
+      <div style="position: absolute; inset: 0;">{{ radialSvg }}</div>
+      <div style="position: absolute; left: 35%; top: 25.8%; width: 30%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(111,220,158,0.55); background: radial-gradient(circle at 50% 40%, #12321f 0%, #08140e 70%); box-shadow: 0 0 90px rgba(47,179,108,0.3), inset 0 0 60px rgba(47,179,108,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 0.6cqw;">
+        <span style="font-size: 1.25cqw; font-weight: 700; letter-spacing: 0.32em; color: #8fe3b0;">YOUR RESULTS</span>
+        <span style="font-family: 'Playfair Display', serif; font-size: 9.5cqw; line-height: 1; background: linear-gradient(100deg, #2fb36c, #c4f6d6 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">80%</span>
+        <span style="font-size: 1.3cqw; font-weight: 800; letter-spacing: 0.26em; color: #f4f1ea;">HISTORICAL WIN RATE</span>
+        <span style="width: 22%; height: 1px; background: rgba(111,220,158,0.45); margin: 0.8cqw 0;"></span>
+        <span style="font-family: 'Playfair Display', serif; font-size: 2.6cqw; line-height: 1.1; color: #f4f1ea; max-width: 70%;">Trade With a Plan.</span>
+      </div>
+      <sc-for list="{{ radialNodes }}" as="n" hint-placeholder-count="11">
+        <span style="position: absolute; left: {{ n.left }}; top: {{ n.top }}; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 0.8cqw; padding: 0.85cqw 1.6cqw; border-radius: 999px; border: 1px solid {{ n.border }}; background: {{ n.bg }}; color: {{ n.color }}; font-size: max(9px, 1.25cqw); font-weight: 800; letter-spacing: 0.16em; white-space: nowrap; backdrop-filter: blur(6px);"><span style="width: 0.7cqw; height: 0.7cqw; min-width: 6px; min-height: 6px; border-radius: 50%; background: {{ n.color }}; box-shadow: 0 0 10px {{ n.color }};"></span>{{ n.label }}</span>
+      </sc-for>
+    </div>
+    </sc-if>
+    <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 32px;">
+        <div style="width: min(78vw, 300px); aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(111,220,158,0.55); background: radial-gradient(circle at 50% 40%, #12321f 0%, #08140e 70%); box-shadow: 0 0 70px rgba(47,179,108,0.3), inset 0 0 50px rgba(47,179,108,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px;">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.3em; color: #8fe3b0;">YOUR RESULTS</span>
+          <span style="font-family: 'Playfair Display', serif; font-size: 84px; line-height: 1; background: linear-gradient(100deg, #2fb36c, #c4f6d6 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">80%</span>
+          <span style="font-size: 11px; font-weight: 800; letter-spacing: 0.22em;">HISTORICAL WIN RATE</span>
+          <span style="width: 40px; height: 1px; background: rgba(111,220,158,0.45); margin: 6px 0;"></span>
+          <span style="font-family: 'Playfair Display', serif; font-size: 20px;">Trade With a Plan.</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+          <sc-for list="{{ radialNodes }}" as="n" hint-placeholder-count="12">
+            <span style="display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; border: 1px solid {{ n.border }}; background: {{ n.bg }}; color: {{ n.color }}; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; white-space: nowrap;"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{ n.color }}; box-shadow: 0 0 8px {{ n.color }};"></span>{{ n.label }}</span>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+</main>
+
+<section id="join" data-screen-label="Final CTA" style="background: radial-gradient(900px 500px at 15% 100%, rgba(47,179,108,0.22), transparent 70%), #07090a; border-top: 1px solid rgba(255,255,255,0.06);">
+  <div style="max-width: 1240px; margin: 0 auto; padding: clamp(80px, 13vw, 130px) clamp(20px,4vw,48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 56px 72px; align-items: center;">
+    <div style="display: flex; flex-direction: column; gap: 28px; align-items: flex-start;">
+      <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; color: #6fdc9e;">The Opening Bell Is Coming.</span>
+      <h2 style="font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(44px, 5.6vw, 84px); line-height: 1.0; letter-spacing: -0.02em; margin: 0;">Stop Watching the Market. <span style="background: linear-gradient(100deg, #2fb36c, #c4f6d6 50%, #3cc47c); -webkit-background-clip: text; background-clip: text; color: transparent;">Start Trading With a Plan.</span></h2>
+      <p style="font-size: 19px; line-height: 1.6; color: rgba(244,241,234,0.75); margin: 0; max-width: 48ch;">Join Erick Salgado every trading day at 9:15 AM ET and experience a more structured way to trade the premarket, economic news, and market opening.</p>
+      <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; color: #8fe3b0; margin: 8px 0 0;">Trade With a Plan. Manage Your Risk. Stay Disciplined.</p>
+    </div>
+    <div style="border-radius: 32px; padding: clamp(28px, 4vw, 44px); background: radial-gradient(500px 300px at 100% 0%, rgba(47,179,108,0.2), transparent 70%), linear-gradient(180deg, #111516, #0b0e0f); border: 1px solid rgba(79,208,138,0.4); box-shadow: 0 40px 120px rgba(0,0,0,0.5), 0 0 80px rgba(47,179,108,0.1); display: flex; flex-direction: column; gap: 24px;">
+      <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.28em; color: #8fe3b0;">STRIKING BELL MEMBERSHIP</span>
+      <div style="display: flex; align-items: baseline; gap: 10px;"><span style="font-family: 'Playfair Display', serif; font-size: clamp(72px, 8vw, 104px); line-height: 0.9; letter-spacing: -0.03em;">$100</span><span style="font-size: 18px; color: rgba(244,241,234,0.6);">/ month</span></div>
+      <div style="height: 1px; background: rgba(255,255,255,0.08);"></div>
+      <sc-if value="{{ pricingTags }}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px;">
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(245,196,81,0.45); background: rgba(245,196,81,0.08); color: rgb(245,196,81); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(245,196,81); box-shadow: 0 0 8px rgb(245,196,81);"></span>Daily premarket trading plans for SPY and QQQ</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,159,74,0.45); background: rgba(255,159,74,0.08); color: rgb(255,159,74); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(255,159,74); box-shadow: 0 0 8px rgb(255,159,74);"></span>Economic news analysis and trade opportunities</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,107,107,0.45); background: rgba(255,107,107,0.08); color: rgb(255,107,107); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(255,107,107); box-shadow: 0 0 8px rgb(255,107,107);"></span>Live market-opening trades with Erick Salgado</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(79,208,138,0.45); background: rgba(79,208,138,0.08); color: rgb(79,208,138); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(79,208,138); box-shadow: 0 0 8px rgb(79,208,138);"></span>Entry, take-profit, and stop-loss levels for published setups</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(76,201,240,0.45); background: rgba(76,201,240,0.08); color: rgb(76,201,240); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(76,201,240); box-shadow: 0 0 8px rgb(76,201,240);"></span>Real-time market commentary and analysis</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(169,139,255,0.45); background: rgba(169,139,255,0.08); color: rgb(169,139,255); font-size: 14px; font-weight: 700; line-height: 1.35;"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: rgb(169,139,255); box-shadow: 0 0 8px rgb(169,139,255);"></span>Access to historical trading results</span>
+      </div></sc-if>
+      <sc-if value="{{ pricingChecks }}" hint-placeholder-val="{{ false }}"><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px;">
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Daily premarket trading plans for SPY and QQQ</li>
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Economic news analysis and trade opportunities</li>
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Live market-opening trades with Erick Salgado</li>
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Entry, take-profit, and stop-loss levels for published setups</li>
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Real-time market commentary and analysis</li>
+        <li style="display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.5;"><span style="flex: none; width: 22px; height: 22px; border-radius: 50%; background: rgba(79,208,138,0.15); color: #4fd08a; display: grid; place-items: center; margin-top: 1px;"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>Access to historical trading results</li>
+      </ul></sc-if>
+      <a href="#" style="display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 8px; padding: 20px clamp(20px, 5vw, 30px); border-radius: 999px; background: linear-gradient(180deg, #a8f0c4, #3cc47c); color: #04140b; font-size: 14px; font-weight: 800; letter-spacing: clamp(0.08em, 0.5vw, 0.18em); text-transform: uppercase; max-width: 100%; box-sizing: border-box; box-shadow: 0 10px 40px rgba(60,196,124,0.25);" style-hover="filter: brightness(1.08);">JOIN STRIKING BELL TODAY <svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid rgba(255,255,255,0.06);">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 56px clamp(20px,4vw,48px) 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px 64px;">
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <span style="font-family: 'Playfair Display', serif; font-size: 22px;">Striking Bell</span>
+      <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(244,241,234,0.5);">Risk Disclosure</span>
+    </div>
+    <p style="grid-column: span 2; font-size: 13px; line-height: 1.75; color: rgba(244,241,234,0.55); margin: 0; max-width: 84ch;">Trading stocks, options, and futures involves substantial risk of loss. The displayed historical results are not a guarantee of future performance. An 80% historical win rate does not imply that any individual trader will achieve the same results. Individual outcomes depend on execution, position sizing, fees, and risk management.</p>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;showCountdown&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Live room window&quot;},&quot;pricingStyle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Checks&quot;,&quot;Tags&quot;],&quot;default&quot;:&quot;Checks&quot;,&quot;tsType&quot;:&quot;'Tags' | 'Checks'&quot;,&quot;section&quot;:&quot;Pricing&quot;}}">
+class Component extends DCLogic {
+  state = { now: Date.now(), ticker: 'QQQ', step: 0, p: 0, hover: null };
+  widgetRef = React.createRef();
+  componentDidMount() {
+    this.t = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    this.onRs = () => { const n = window.innerWidth < 640; if (n !== this.state.narrow) this.setState({ narrow: n }); };
+    this.onRs(); window.addEventListener('resize', this.onRs);
+    this.cyc = setInterval(() => this.setState(s => ({ T: ((s.T || 0) + 0.03) % 4 })), 60);
+    const start = () => {
+      if (this.started) return; this.started = true;
+      const t0 = performance.now(), dur = 1900;
+      const tick = now => {
+        const k = Math.min(1, (now - t0) / dur), p = 1 - Math.pow(1 - k, 3);
+        this.setState({ p }); if (k < 1) this.raf = requestAnimationFrame(tick);
+      };
+      this.raf = requestAnimationFrame(tick);
+    };
+    const el = this.widgetRef.current;
+    if (el && 'IntersectionObserver' in window) {
+      this.io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { start(); this.io.disconnect(); } }, { threshold: 0.3 });
+      this.io.observe(el);
+    } else start();
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.onRs); clearInterval(this.t); clearInterval(this.cyc); cancelAnimationFrame(this.raf); this.io && this.io.disconnect(); }
+  countdown() {
+    const et = new Date(new Date(this.state.now).toLocaleString('en-US', { timeZone: 'America/New_York' }));
+    const target = new Date(et); target.setHours(9, 15, 0, 0);
+    if (et >= target) target.setDate(target.getDate() + 1);
+    while (target.getDay() === 0 || target.getDay() === 6) target.setDate(target.getDate() + 1);
+    const d = Math.max(0, Math.floor((target - et) / 1000)), p = n => String(n).padStart(2, '0');
+    return `${p(Math.floor(d / 3600))}:${p(Math.floor(d % 3600 / 60))}:${p(d % 60)}`;
+  }
+  chart() {
+    const h = React.createElement, step = this.state.step;
+    const cfg = this.state.ticker === 'QQQ'
+      ? { base: 511.9, entry: 512.6, target: 515.4, stop: 511.2, seed: 7 }
+      : { base: 589.2, entry: 589.8, target: 592.6, stop: 588.4, seed: 23 };
+    let s = cfg.seed; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    const N = 56, c = []; let p = cfg.base;
+    for (let i = 0; i < N; i++) {
+      const goal = i < 26 ? cfg.entry - 0.2 : i < 44 ? cfg.target + 0.1 : cfg.target - 0.15;
+      const o = p, cl = o + (goal - p) * (i < 26 ? 0.18 : 0.16) + (rnd() - 0.5) * 0.55;
+      c.push({ o, c: cl, hi: Math.max(o, cl) + rnd() * 0.25, lo: Math.min(o, cl) - rnd() * 0.25 }); p = cl;
+    }
+    const lo = Math.min(cfg.stop, ...c.map(k => k.lo)) - 0.35, hi = Math.max(cfg.target, ...c.map(k => k.hi)) + 0.35;
+    const W = 900, H = 440, L = 16, R = 800, T = 24, B = 416;
+    const y = v => T + (hi - v) / (hi - lo) * (B - T), x = i => L + (i + 0.5) * ((R - L) / N), cw = (R - L) / N * 0.56;
+    const kids = [h('defs', { key: 'd' }, h('filter', { id: 'sbglow', x: '-20%', y: '-20%', width: '140%', height: '140%' }, h('feGaussianBlur', { stdDeviation: 4, result: 'b' }), h('feMerge', null, h('feMergeNode', { in: 'b' }), h('feMergeNode', { in: 'SourceGraphic' }))))];
+    for (let g = 0; g <= 5; g++) {
+      const v = lo + (hi - lo) * g / 5, yy = y(v);
+      kids.push(h('line', { key: 'g' + g, x1: L, x2: R, y1: yy, y2: yy, stroke: 'rgba(255,255,255,0.05)' }));
+      kids.push(h('text', { key: 'gt' + g, x: R + 16, y: yy + 4, fill: 'rgba(244,241,234,0.45)', fontSize: 12, fontFamily: 'Manrope' }, v.toFixed(2)));
+    }
+    if (step >= 1) {
+      const xv = x(25.5) - (R - L) / N / 2;
+      kids.push(h('line', { key: 'v', x1: xv, x2: xv, y1: T, y2: B, stroke: '#e5484d', strokeDasharray: '4 4', strokeWidth: 1.5 }));
+      kids.push(h('rect', { key: 'vr', x: xv - 70, y: T, width: 140, height: 24, rx: 6, fill: '#e5484d' }));
+      kids.push(h('text', { key: 'vt', x: xv, y: T + 16, textAnchor: 'middle', fill: '#fff', fontSize: 11, fontWeight: 800, fontFamily: 'Manrope', letterSpacing: 1 }, '9:15 AM ET · LIVE'));
+    }
+    if (step === 2) kids.push(h('rect', { key: 'z', x: x(26) - cw, y: y(cfg.target), width: x(43) - x(26) + cw * 2, height: y(cfg.entry) - y(cfg.target), fill: 'rgba(79,208,138,0.07)', stroke: 'rgba(79,208,138,0.25)', strokeDasharray: '3 4', rx: 10 }));
+    c.forEach((k, i) => {
+      const up = k.c >= k.o, col = up ? '#22c55e' : '#ef4444';
+      kids.push(h('line', { key: 'w' + i, x1: x(i), x2: x(i), y1: y(k.hi), y2: y(k.lo), stroke: col, strokeWidth: 1.4 }));
+      kids.push(h('rect', { key: 'b' + i, x: x(i) - cw / 2, y: y(Math.max(k.o, k.c)), width: cw, height: Math.max(1.5, Math.abs(y(k.o) - y(k.c))), fill: col, rx: 1 }));
+    });
+    const lvl = (key, v, col, label, dark) => {
+      kids.push(h('line', { key, x1: L, x2: R, y1: y(v), y2: y(v), stroke: col, strokeDasharray: key === 'en' ? '' : '6 5', strokeWidth: 1.5, opacity: 0.9 }));
+      kids.push(h('rect', { key: key + 'r', x: R - 168, y: y(v) - 12, width: 164, height: 24, rx: 6, fill: col }));
+      kids.push(h('text', { key: key + 't', x: R - 86, y: y(v) + 4, textAnchor: 'middle', fill: dark ? '#04140b' : '#fff', fontSize: 12, fontWeight: 800, fontFamily: 'Manrope' }, `${label} ${v.toFixed(2)}`));
+    };
+    lvl('tg', cfg.target, '#8fe3b0', 'TARGET', true);
+    lvl('en', cfg.entry, '#f4f1ea', 'ENTRY', true);
+    lvl('sl', cfg.stop, '#ef4444', 'STOP', false);
+    if (step === 2) {
+      const x0 = x(26), y0 = y(cfg.entry), x1 = x(43), y1 = y(cfg.target);
+      kids.push(h('path', { key: 'cv', d: `M${x0},${y0} C${x0 + (x1 - x0) * 0.5},${y0} ${x0 + (x1 - x0) * 0.55},${y1} ${x1},${y1}`, fill: 'none', stroke: '#b4f3cc', strokeWidth: 3, filter: 'url(#sbglow)' }));
+      kids.push(h('circle', { key: 'cd', cx: x1, cy: y1, r: 6, fill: '#fff', filter: 'url(#sbglow)' }));
+    }
+    return h('svg', { viewBox: `0 0 ${W} ${H}`, style: { width: '100%', height: 'auto', display: 'block' } }, kids);
+  }
+  days() {
+    if (this._days) return this._days;
+    const recent = 'BWWWWWWWBWBWBWLLWWWWBWWWWWWWWW'.split('');
+    const early = [].concat(Array(64).fill('W'), Array(22).fill('L'), Array(18).fill('B'));
+    let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = early.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [early[i], early[j]] = [early[j], early[i]]; }
+    return (this._days = early.concat(recent));
+  }
+  pts() {
+    if (this._pts) return this._pts;
+    let c = 0; return (this._pts = [0].concat(this.days().map(r => (c += r === 'W' ? 1 : r === 'L' ? -1 : 0))));
+  }
+  cumChart() {
+    const h = React.createElement, pts = this.pts(), d = this.days(), p = this.state.p, hv = this.state.hover;
+    const W = 1000, H = 130, N = pts.length - 1, max = Math.max(...pts) + 4, min = Math.min(0, ...pts) - 2;
+    const x = i => (i / N) * W, y = v => 6 + (max - v) / (max - min) * (H - 12);
+    const line = pts.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+    const head = Math.round(p * N), dot = (i, big) => h('span', { key: 'dot' + big, style: { position: 'absolute', left: `${x(i) / W * 100}%`, top: `${y(pts[i]) / H * 100}%`, width: big ? 12 : 10, height: big ? 12 : 10, borderRadius: '50%', background: '#4fc98a', transform: 'translate(-50%,-50%)', boxShadow: '0 0 0 4px rgba(79,201,138,0.18), 0 0 14px rgba(79,201,138,0.8)', pointerEvents: 'none' } });
+    const kids = [h('svg', { key: 's', viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', style: { width: '100%', height: H, display: 'block' } },
+      h('defs', null,
+        h('linearGradient', { id: 'sbcum', x1: 0, x2: 0, y1: 0, y2: 1 }, h('stop', { offset: 0, stopColor: '#4fc98a', stopOpacity: 0.25 }), h('stop', { offset: 1, stopColor: '#4fc98a', stopOpacity: 0 })),
+        h('clipPath', { id: 'sbclip' }, h('rect', { x: 0, y: 0, width: W * p, height: H }))),
+      h('line', { x1: 0, x2: W, y1: y(0), y2: y(0), stroke: 'rgba(255,255,255,0.12)', strokeDasharray: '3 5', vectorEffect: 'non-scaling-stroke' }),
+      h('g', { clipPath: 'url(#sbclip)' },
+        h('path', { d: `${line} L${W},${y(0)} L0,${y(0)} Z`, fill: 'url(#sbcum)' }),
+        h('path', { d: line, fill: 'none', stroke: '#4fc98a', strokeWidth: 2.5, strokeLinejoin: 'round', vectorEffect: 'non-scaling-stroke' })))];
+    if (hv == null) kids.push(dot(head, true));
+    else {
+      const r = d[hv - 1], lbl = !r ? 'Start' : r === 'W' ? 'Win' : r === 'L' ? 'Loss' : 'Breakeven', col = r === 'L' ? '#f0716a' : r === 'B' ? '#e0a13a' : '#4fc98a', left = x(hv) / W * 100;
+      kids.push(h('span', { key: 'vl', style: { position: 'absolute', left: `${left}%`, top: 0, bottom: 0, width: 1, background: 'rgba(244,241,234,0.25)', pointerEvents: 'none' } }));
+      kids.push(dot(hv, false));
+      kids.push(h('span', { key: 'tip', style: { position: 'absolute', left: `${left}%`, top: -8, transform: `translate(${left > 80 ? '-105%' : left < 20 ? '5%' : '-50%'}, -100%)`, background: '#1a1e1e', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 10, padding: '8px 12px', fontSize: 12, whiteSpace: 'nowrap', pointerEvents: 'none', boxShadow: '0 10px 30px rgba(0,0,0,0.5)' } },
+        `Day ${hv} · `, h('span', { style: { color: col, fontWeight: 800 } }, lbl), ` · ${pts[hv] >= 0 ? '+' : ''}${pts[hv]}`));
+    }
+    return h('div', { style: { position: 'relative' } }, kids);
+  }
+  replayVals(stepsData) {
+    const T = this.state.T || 0, step = Math.floor(T), prog = T - step;
+    const feed = [];
+    if (T >= 0.1) feed.push({ date: 'Nov 4, 07:17 AM ET', title: 'Wednesday Pre-Market', body: 'I will Buy SPY at 760 Level for a 1-point take profit or a 1-point stop loss', win: T >= 2.0, card: true, plain: false });
+    const mins = Math.round(7 * 60 + 17 + Math.min(T, 2.2) * 12);
+    return {
+      howSteps: stepsData.map(([num, title, copy], i) => ({ num, title, copy, o: step === i ? '1' : '0.45', prog: step === i ? (prog * 100).toFixed(1) + '%' : (i < step ? '100%' : '0%'), select: () => this.setState({ T: i }) })),
+      replayFeed: feed, winHit: T >= 2.0, isLive: T >= 1.05, isPre: T < 1.05,
+      replayClock: Math.floor(mins / 60) + ':' + String(mins % 60).padStart(2, '0') + ' AM',
+      replayChart: this.replayChart(T)
+    };
+  }
+  replayChart(T) {
+    const h = React.createElement;
+    if (!this._rp) {
+      let s = 5, p = 760.42; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647, c = [];
+      for (let i = 0; i < 60; i++) {
+        const g = i < 24 ? 760.35 : i < 31 ? 759.98 : i < 44 ? 760.45 : 761.08;
+        const o = p, cl = o + (g - p) * 0.22 + (rnd() - 0.5) * 0.16;
+        c.push({ o, c: cl, hi: Math.max(o, cl) + rnd() * 0.07, lo: Math.min(o, cl) - rnd() * 0.07 }); p = cl;
+      }
+      c[30].lo = Math.min(c[30].lo, 759.97);
+      this._rp = c;
+    }
+    const c = this._rp, n = Math.max(3, Math.min(60, Math.round(T < 1 ? 3 + 28 * T : 31 + 26 * (T - 1))));
+    const nar = !!this.state.narrow, W = nar ? 380 : 760, H = nar ? 400 : 380, L = 8, R = W - 80, T0 = 16, B = H - 14, lo = 758.75, hi = 761.35;
+    const y = v => T0 + (hi - v) / (hi - lo) * (B - T0), x = i => L + (i + 0.5) * ((R - L) / 60), cw = (R - L) / 60 * 0.6;
+    const k = [];
+    for (let g = 0; g <= 5; g++) { const v = lo + (hi - lo) * g / 5; k.push(h('line', { key: 'g' + g, x1: L, x2: R, y1: y(v), y2: y(v), stroke: 'rgba(255,255,255,0.045)' }), h('text', { key: 'gt' + g, x: R + 12, y: y(v) + 4, fill: 'rgba(244,241,234,0.4)', fontSize: 11, fontFamily: 'JetBrains Mono' }, v.toFixed(2))); }
+    const lv = Math.max(0, Math.min(1, (T - 0.1) / 0.1));
+    const level = (key, v, col, label, dark) => k.push(h('g', { key, opacity: lv },
+      h('line', { x1: L, x2: R, y1: y(v), y2: y(v), stroke: col, strokeDasharray: key === 'en' ? '' : '6 5', strokeWidth: 1.4 }),
+      h('rect', { x: L + 6, y: y(v) - 11, width: 128, height: 22, rx: 5, fill: col }),
+      h('text', { x: L + 70, y: y(v) + 4, textAnchor: 'middle', fill: dark ? '#04140b' : '#fff', fontSize: 11, fontWeight: 800, fontFamily: 'JetBrains Mono' }, label + ' ' + v.toFixed(2))));
+    if (n > 31) k.push(h('rect', { key: 'zone', x: x(31) - cw, y: y(761), width: x(n - 1) - x(31) + cw * 2, height: y(760) - y(761), fill: 'rgba(52,199,120,0.09)' }));
+    level('tp', 761, '#34c778', 'TAKE PROFIT', true); level('en', 760, '#e9e7e1', 'BUY', true); level('sl', 759, '#e5484d', 'STOP', false);
+    for (let i = 0; i < n; i++) { const q = c[i], up = q.c >= q.o, col = up ? '#22c55e' : '#ef4444';
+      k.push(h('line', { key: 'w' + i, x1: x(i), x2: x(i), y1: y(q.hi), y2: y(q.lo), stroke: col, strokeWidth: 1.3 }), h('rect', { key: 'b' + i, x: x(i) - cw / 2, y: y(Math.max(q.o, q.c)), width: cw, height: Math.max(1.5, Math.abs(y(q.o) - y(q.c))), fill: col, rx: 1 })); }
+    if (n > 31) { const bx = x(30), by = y(c[30].lo) + 14;
+      k.push(h('g', { key: 'buy', style: { animation: 'sbIn .4s both' } }, h('path', { d: `M${bx},${by - 6} l7,11 h-14 z`, fill: '#34c778' }), h('rect', { x: bx - 46, y: by + 9, width: 92, height: 22, rx: 11, fill: '#34c778' }), h('text', { x: bx, y: by + 24, textAnchor: 'middle', fill: '#04140b', fontSize: 11, fontWeight: 800, fontFamily: 'JetBrains Mono' }, 'BUY 760.00'))); }
+    if (n >= 57) { const tx = x(56), ty = y(761);
+      k.push(h('g', { key: 'tp', style: { animation: 'sbIn .4s both' } }, h('circle', { cx: tx, cy: ty, r: 6, fill: '#fff', stroke: '#34c778', strokeWidth: 3 }), h('rect', { x: tx - 150, y: ty - 40, width: 150, height: 26, rx: 13, fill: '#34c778' }), h('text', { x: tx - 75, y: ty - 23, textAnchor: 'middle', fill: '#04140b', fontSize: 11.5, fontWeight: 800, fontFamily: 'JetBrains Mono' }, 'TARGET HIT +1.00'))); }
+    const last = c[n - 1].c, lc = last >= 760 ? '#22c55e' : '#ef4444';
+    k.push(h('line', { key: 'lp', x1: L, x2: R, y1: y(last), y2: y(last), stroke: lc, strokeWidth: 1, strokeDasharray: '1 3', opacity: 0.7 }), h('rect', { key: 'lpr', x: R + 4, y: y(last) - 11, width: 70, height: 22, rx: 4, fill: lc }), h('text', { key: 'lpt', x: R + 39, y: y(last) + 4, textAnchor: 'middle', fill: '#fff', fontSize: 11, fontWeight: 800, fontFamily: 'JetBrains Mono' }, last.toFixed(2)));
+    return h('svg', { viewBox: `0 0 ${W} ${H}`, style: { width: '100%', height: 'auto', display: 'block' } }, k);
+  }
+  radial() {
+    const h = React.createElement, cx = 500, cy = 310;
+    const C = { red: '255,107,107', amber: '245,196,81', green: '79,208,138', blue: '111,168,255', violet: '169,139,255', orange: '255,159,74', teal: '63,214,198', pink: '255,111,174', lime: '182,227,90', emerald: '52,211,153', rose: '240,112,117', cyan: '76,201,240' };
+    const defs = [
+      ['LIVE TRADING ROOM', -90, 'o', 'red'], ['DAILY TRADE PLAN', -138, 'o', 'amber'], ['TRADE SUGGESTIONS', -42, 'o', 'green'],
+      ['SPY', 180, 'o', 'blue'], ['QQQ', 0, 'o', 'violet'], ['ECONOMIC NEWS', 132, 'o', 'orange'], ['ERICK SALGADO', 48, 'o', 'pink'],
+      ['ENTRY LEVELS', -158, 'i', 'lime'], ['TAKE PROFIT', -22, 'i', 'emerald'], ['STOP LOSS', 158, 'i', 'rose'], ['MARKET OPEN', 22, 'i', 'cyan']
+    ];
+    const nodes = defs.map(([label, deg, ring, col]) => {
+      const a = deg * Math.PI / 180, rx = ring === 'o' ? 445 : 290, ry = ring === 'o' ? 278 : 178;
+      return { label, x: cx + Math.cos(a) * rx, y: cy + Math.sin(a) * ry, a, c: C[col] };
+    });
+    const kids = [
+      h('defs', { key: 'd' }, h('radialGradient', { id: 'sbglow2' }, h('stop', { offset: 0, stopColor: '#2fb36c', stopOpacity: 0.32 }), h('stop', { offset: 1, stopColor: '#2fb36c', stopOpacity: 0 }))),
+      h('ellipse', { key: 'e1', cx, cy, rx: 470, ry: 296, fill: 'none', stroke: 'rgba(255,255,255,0.06)' }),
+      h('ellipse', { key: 'e2', cx, cy, rx: 310, ry: 198, fill: 'none', stroke: 'rgba(255,255,255,0.05)' }),
+      h('circle', { key: 'gl', cx, cy, r: 270, fill: 'url(#sbglow2)' }),
+      h('g', { key: 'spin1', style: { transformOrigin: '500px 310px', animation: 'sbSpin 60s linear infinite' } }, h('circle', { cx, cy, r: 205, fill: 'none', stroke: 'rgba(111,220,158,0.28)', strokeWidth: 3, strokeDasharray: '70 55' })),
+      h('g', { key: 'spin2', style: { transformOrigin: '500px 310px', animation: 'sbSpin 40s linear infinite reverse' } }, h('circle', { cx, cy, r: 178, fill: 'none', stroke: 'rgba(111,220,158,0.35)', strokeWidth: 1.5, strokeDasharray: '8 7' })),
+      h('circle', { key: 'r3', cx, cy, r: 240, fill: 'none', stroke: 'rgba(111,220,158,0.12)', strokeWidth: 2, strokeDasharray: '2 14' })
+    ];
+    nodes.forEach((n, i) => {
+      const sx = cx + Math.cos(n.a) * 152, sy = cy + Math.sin(n.a) * 152;
+      kids.push(h('line', { key: 'l' + i, x1: n.x, y1: n.y, x2: sx, y2: sy, stroke: 'rgba(' + n.c + ',0.75)', strokeWidth: 2.2, strokeLinecap: 'round', strokeDasharray: '0 9', style: { animation: 'sbFlow ' + (1.2 + (i % 4) * 0.25) + 's linear infinite' } }));
+    });
+    return {
+      radialSvg: h('svg', { viewBox: '0 0 1000 620', style: { width: '100%', height: '100%', display: 'block', overflow: 'visible' } }, kids),
+      radialNodes: nodes.map(n => ({ label: n.label, left: (n.x / 10) + '%', top: (n.y / 6.2) + '%', color: 'rgb(' + n.c + ')', border: 'rgba(' + n.c + ',0.5)', bg: 'rgba(' + n.c + ',0.1)' }))
+    };
+  }
+  renderVals() {
+    const showCountdown = this.props.showCountdown ?? true;
+    const stepsData = [
+      ['01', 'Get Your Daily Trade Plan', 'Before the market opens, review our premarket analysis for QQQ and SPY, including potential entries, targets, and risk levels.'],
+      ['02', 'Follow the Live Market Analysis', 'Join Erick at 9:15 AM ET for real-time commentary, economic news coverage, and opening-bell setups.'],
+      ['03', 'Execute With a Clear Plan', 'Use the trading levels and live commentary to make your own decisions instead of reacting emotionally to every market movement.']
+    ];
+    return {
+      showCountdown, hideCountdown: !showCountdown,
+      countdown: this.countdown(),
+      feed: [
+        { type: 'plan', win: true, date: 'Nov 9, 07:05 AM ET', title: 'Monday Pre-Market', body: 'Good Morning Traders. Sentiment is bullish, but we are too far from the VWAP for a pre-market session. So, I will start a small position (1 micro) at 739 SPY and will add another micro at the VWAP. Stop = Losing the VWAP (creating and breaking a Lower Low below the VWAP)' },
+        { type: 'plan', win: true, date: 'Nov 4, 07:17 AM ET', title: 'Wednesday Pre-Market', body: 'I will Buy SPY at 760 Level for a 1-point take profit or a 1-point stop loss' },
+        { type: 'live', win: false, date: 'Nov 3, 09:16 AM ET', title: 'Striking Bell', body: 'Striking Bell Live Starting' },
+        { type: 'plan', win: true, date: 'Nov 3, 07:24 AM ET', title: 'Tuesday Pre-Market', body: 'I will buy SPY and QQQ when they break the VWAP, go to the first deviation, retest, and hold above the VWAP... Stop Loss: New Lower Low below the VWAP, Take Profit: Seconde VWAP Deviation' },
+        { type: 'live', win: false, date: 'Nov 2, 09:14 AM ET', title: 'Striking Bell', body: 'Striking Bell Live Starting' },
+        { type: 'exit', win: false, date: 'Nov 2, 07:44 AM ET', title: 'Take profit now!', body: 'Take your profit at the VWAP ES.' },
+        { type: 'plan', win: true, date: 'Nov 2, 07:21 AM ET', title: 'Monday Pre-Market', body: "It's a new week following Friday's massive sell-off, and I'm planning to start cautiously as I assess the market sentiment and see how buyers and sellers position themselves. My trading plan for today is simple: I'll wait for SPY to reach the 758 level, where we have significant institutional absorption. If price holds that level and confirms support, I'll look for a LONG entry. I expect 758 to act as strong support, but if buyers fail to defend it and price breaks below, we could unlock another major wave of selling. Patience is key today. Let the market confirm the trade before taking action." }
+      ].map(m => { const hit = ['plan', 'live', 'exit'][this.state.step] === m.type; return { ...m, card: m.win, plain: !m.win, o: hit ? '1' : '0.35' }; }),
+      cumChart: this.cumChart(),
+      ...this.radial(),
+      wide: !this.state.narrow, narrow: !!this.state.narrow, tileCols: this.state.narrow ? 15 : 30,
+      pricingTags: (this.props.pricingStyle ?? 'Checks') === 'Tags', pricingChecks: (this.props.pricingStyle ?? 'Checks') !== 'Tags',
+      ...this.replayVals(stepsData),
+      widgetRef: this.widgetRef,
+      ringDash: `${(361.9 * this.state.p).toFixed(1)} 452.4`,
+      rateN: Math.round(80 * this.state.p), streakN: Math.round(13 * this.state.p), last10N: Math.round(10 * this.state.p), tradesN: Math.round(182 * this.state.p),
+      barW: `${(this.state.p * 100).toFixed(1)}%`,
+      cumLabel: `+${Math.round(63 * this.state.p)}`,
+      onChartMove: e => { const r = e.currentTarget.getBoundingClientRect(), N = this.pts().length - 1; const i = Math.max(0, Math.min(N, Math.round((e.clientX - r.left) / r.width * N))); if (i !== this.state.hover) this.setState({ hover: i }); },
+      onChartLeave: () => this.setState({ hover: null }),
+      last30: this.days().slice(-30).map((r, i) => { const k = Math.max(0, Math.min(1, (this.state.p - i / 30 * 0.6) / 0.4)); return { color: r === 'W' ? '#4fc98a' : r === 'L' ? '#e5534b' : '#c8861a', label: r === 'W' ? 'Win' : r === 'L' ? 'Loss' : 'Breakeven', o: k.toFixed(2), t: `scaleY(${(0.3 + 0.7 * k).toFixed(2)})` }; }),
+      stats: [
+        { n: '182', label: 'Total Trades', color: '#f4f1ea' },
+        { n: '118', label: 'Winning Trades', color: '#8fe3b0' },
+        { n: '30', label: 'Losing Trades', color: '#f07075' },
+        { n: '34', label: 'Breakeven Trades', color: '#f4f1ea' }
+      ],
+      streak: Array.from({ length: 13 }, (_, i) => ({ o: (0.35 + 0.65 * (i + 1) / 13).toFixed(2) })),
+      watch: ["See what he's watching.", "Hear when he's buying or selling.", 'Understand why.'],
+      members: ['MR', 'JT', 'AL', 'DK'],
+      tickers: ['QQQ', 'SPY'].map(name => ({ name, active: this.state.ticker === name, inactive: this.state.ticker !== name, select: () => this.setState({ ticker: name }) })),
+      steps: stepsData.map(([num, title, copy], i) => ({ num, title, copy, active: this.state.step === i, inactive: this.state.step !== i, select: () => this.setState({ step: i }) }))
+    };
+  }
+}
+</script>
+
+
+</body></html>
